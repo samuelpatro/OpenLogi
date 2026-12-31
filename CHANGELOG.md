@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-31
+
+### Added
+
+- *(gui)* install a downloaded update when the app quits ([#2970](https://github.com/AprilNEA/OpenLogi/pull/2970))
+- *(gui)* lead the device page with the device itself
+- *(gui)* give card titles and setting captions their own type steps
+- *(gui)* lay the device page out in two columns
+- *(flow)* let devices that miss a crossing catch up ([#2969](https://github.com/AprilNEA/OpenLogi/pull/2969))
+
+### Fixed
+
+- *(assets)* keep key markers when an image canvas is fractional or missing ([#2993](https://github.com/AprilNEA/OpenLogi/pull/2993))
+- *(agent)* keep wheel inversion steady across reconnects ([#2330](https://github.com/AprilNEA/OpenLogi/pull/2330))
+- *(gui)* read Disable Keys over the keyboard's new connection ([#2992](https://github.com/AprilNEA/OpenLogi/pull/2992))
+- *(windows)* make restart to update work with trellix endpoint security ([#2990](https://github.com/AprilNEA/OpenLogi/pull/2990))
+- *(inject)* drain the autorelease pool after posting macos events ([#2925](https://github.com/AprilNEA/OpenLogi/pull/2925))
+- *(hid)* repeat a known device's feature-table walk hourly, not every other scan ([#2724](https://github.com/AprilNEA/OpenLogi/pull/2724))
+- *(nix)* defer to the programs.openlogi options nixpkgs now declares ([#2587](https://github.com/AprilNEA/OpenLogi/pull/2587))
+- *(deps)* update openlogi-async-hid to 0.5.3-openlogi.2 ([#2986](https://github.com/AprilNEA/OpenLogi/pull/2986))
+- *(assets)* match a keyboard whose ids several depots share by its name ([#2985](https://github.com/AprilNEA/OpenLogi/pull/2985))
+- *(gui)* make the selected tab visible on light panels
+
 ## [0.9.1] - 2026-12-30
 
 ### Added
